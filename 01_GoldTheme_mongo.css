@@ -1,0 +1,17 @@
+@import url("https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Solaris/Solaris.css");
+@import url("https://cdn.jsdelivr.net/gh/Druidblack/jellyfin-icon-metadata@main/public-icon.css");
+@import url("https://cdn.jsdelivr.net/gh/KartoffelChipss/Jellyfin-Lucide@main/theme/jellyfin-lucide.css");
+:root {
+  --jt-logo: normal;
+  --jt-logo-banner: contain;
+  --jt-server-name: 1;
+  --jt-cast-round: 0;
+  --jt-mascot-login: 0;
+  --jt-mascot-bg: 0;
+  --jt-mascot-footer: 0;
+  --jt-mascot-empty: 0;
+  --jt-mascot-menu: 0;
+  --jt-login-text: "Willkommen Mongo";
+  --jt-footer: none;
+  --jt-header-gap: 0.8em;
+}
